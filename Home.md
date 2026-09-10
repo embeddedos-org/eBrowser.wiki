@@ -1,6 +1,6 @@
 # eBrowser
 
-eBrowser â€” Embedded Web Browser
+eBrowser — Embedded Web Browser
 
 This wiki is a maintained navigation layer for [embeddedos-org/eBrowser](https://github.com/embeddedos-org/eBrowser). Source files on the `master` default branch remain authoritative for code, commands, policies, and release behavior.
 

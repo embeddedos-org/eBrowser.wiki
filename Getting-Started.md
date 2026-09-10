@@ -2,7 +2,7 @@
 
 ## Repository purpose
 
-eBrowser â€” Embedded Web Browser
+eBrowser — Embedded Web Browser
 
 ## First steps
 

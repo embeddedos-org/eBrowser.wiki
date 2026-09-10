@@ -2,7 +2,7 @@
 
 ## What is `eBrowser`?
 
-eBrowser â€” Embedded Web Browser
+eBrowser — Embedded Web Browser
 
 ## Which branch does this wiki describe?
 
